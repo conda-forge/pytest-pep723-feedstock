@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pytest-pep723
-  version: "0.1.0"
+  version: "0.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pytest-pep723/pytest_pep723-${{ version }}.tar.gz
-  sha256: 563d8268b942002c576ae24f75ce708725d42e5b1dad191c353f5ae120d0fae1
+  sha256: 2cb3172b86938f424e6d95acbc992dc820221ad0929c827c84f901c64373c56d
 
 build:
   noarch: python
